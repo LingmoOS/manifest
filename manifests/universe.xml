@@ -45,6 +45,7 @@
     <project name="cadence" path="lib/cadence" />
     <project name="lingmo_qt_plugins" path="lib/qt_plugins" />
     <project name="lingmo-version" path="lib/version" />
+    <project name="lingmo-graphics" path="lib/graphics/lingmo-graphics" />
 
     <!-- Boot -->
     <project name="lingmo-grub-config" path="boot/grub-config" />
@@ -62,7 +63,12 @@
     <project name="lingmo-archive-manager" path="apps/lingmo_archive_manager" />
     <project name="lingmo-calculator" path="apps/lingmo_calculator" />
     <project name="lingmo-clock" path="apps/lingmo-clock" />
+    <project name="lingmo-disk-manager" path="apps/lingmo_disk_manager" />
+    <project name="lingmo-font-viewer" path="apps/lingmo_font_viewer" />
+    <project name="lingmo-music-player" path="apps/lingmo_music_player" />
+    <project name="lingmo-package-installer" path="apps/lingmo_package_installer" />
     <project name="lingmo-photos" path="apps/lingmo_photos" />
+    <project name="lingmo-reminder" path="apps/lingmo_reminder" />
     <project name="lingmo-search" path="apps/lingmo-search" />
     <project name="lingmo_settings" path="apps/lingmo_settings" />
     <project name="lingmo_system_monitor" path="apps/lingmo_system_monitor" />
