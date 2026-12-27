@@ -65,7 +65,8 @@
     <project name="lingmo-music-player" path="apps/lingmo_music_player" />
     <project name="lingmo-package-installer" path="apps/lingmo_package_installer" />
     <project name="lingmo-photos" path="apps/lingmo_photos" />
-    <project name="lingmo-reminder" path="apps/lingmo_reminder" />
+    <project name="lingmo-preview" path="apps/lingmo_preview" />
+    <project name="lingmo-reminders" path="apps/lingmo_reminders" />
     <project name="lingmo-search" path="apps/lingmo-search" />
     <project name="lingmo_settings" path="apps/lingmo_settings" />
     <project name="lingmo_system_monitor" path="apps/lingmo_system_monitor" />
